@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Sistema de Control de Rescate y Adopción Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1>Refugio de Rescate y Adopción Animal</h1>
+            <p>Sistema de gestión y control de casos</p>
+            <nav class="site-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="reportar.html">Reportar Rescate</a></li>
+                    <li><a href="rescates.html">Listado de Rescates</a></li>
+                </ul>
+            </nav>
+            
+        </div>
+    </header>
+       
+    <main class="container">
+        <section>
+            <img src="imagen/adopcion1.jpg" alt="Animales en adopción" class="hero-banner"> 
+            <h2>Bienvenido al Sistema de Control de Refugio, Rescate y Adopcion Animal</h2>
+            <p>Este sistema permite registrar nuevos animales rescatados, 
+                gestionar su estado de salud e integrar el seguimiento necesario para su posterior proceso de adopción.</p>
+        </section>
+
+        <section>
+            <h2>Resumen del Refugio</h2>
+            <div class="grid-cards">
+                <article class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Animales en Resguardo</h3>
+                        <span class="badge badge-baja">Activo</span>
+                    </div>
+                    <p class="card-body">Actualmente contamos con 86 animales bajo nuestro cuidado activo.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">Estado general</span>
+                        <span class="badge badge-success">Operativo</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Casos Prioritarios</h3>
+                        <span class="badge badge-alta">Urgencia Alta</span>
+                    </div>
+                    <p class="card-body">Hay 2 casos registrados con nivel de urgencia médica alta que requieren atención inmediata y 3 que necesitan cuidado medio de poco riesgo.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">Atención médica</span>
+                        <span class="badge badge-danger">Prioridad</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Adopciones Exitosas</h3>
+                        <span class="badge badge-media">En Seguimiento</span>
+                    </div>
+                    <p class="card-body">Durante este mes se han concretado 13 adopciones responsables, dándoles así un hogar y cuidado a nuestras mascotas.</p>
+                    <div class="card-footer">
+                        <span class="card-meta">Balance mensual</span>
+                        <span class="badge badge-info">13 Hogares</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- SECCIÓN DE DEMOSTRACIÓN DE COMPONENTES DEL UI KIT -->
+        <section>
+            <h2>Formulario para nuevos registros de rescates y adopciones (Design System)</h2>
+            
+            <!--Demostración de Botones -->
+            <div class="card" style="margin-bottom: 1.5rem;">
+              <div class="card-header">
+                   <h3 class="card-title">Botones e Interacción</h3>
+                </div>
+                <p class="card-body">Prueba pasar el cursor o navegar con la tecla Tab sobre los botones:</p>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-primary">Registrar Rescate (Primario)</button>
+                    <button type="button" class="btn btn-secondary">Ver Detalles (Secundario)</button>
+                    <button type="button" class="btn btn-danger">Eliminar Caso (Peligro)</button>
+                </div>
+            </div>
+              
+
+            
+            <!--Demostración de Controles de Formulario -->
+            <div class="form-card">
+                <fieldset class="form-fieldset">
+                    <legend>Informacion del Caso que se va a Reportar</legend>
+                    <form action="#">
+                        <div class="form-group">
+                            <label for="demo-nombre" class="form-label">Nombre del animal o caso:</label>
+                            <input type="text" id="demo-nombre" class="form-control" placeholder="Ej. Dasha - Caso Av. Principal">
+                        </div>
+                        <div class="form-group">
+                            <label for="demo-categoria" class="form-label">Categoría:</label>
+                            <select id="demo-categoria" class="form-control">
+                                <option value="">-- Seleccione una categoría --</option>
+                                <option value="perros">Perros</option>
+                                <option value="gatos">Gatos</option>
+                                <option value="fauna">Fauna Silvestre</option>
+                            </select>
+                        </div>
+                    </form>
+                     <div class="form-group">
+                        <label for="descripcion" class="form-label">Descripción detallada del estado de hallazgo:</label>
+                        <textarea id="descripcion" name="descripcion" rows="6" cols="50" class="form-control" required placeholder="Describa aquí el estado físico, lugar exacto y condiciones en las que se encontró el animal..."></textarea>
+                    </div>
+                    
+                <legend>Nivel de Urgencia Médica Requerida:</legend>
+                   <div class="radio-group">
+                        <input type="radio" id="urgencia_alta" name="urgencia" value="alta" required>
+                        <label for="urgencia_alta" lass="radio-item">Alta</label>
+
+                        <input type="radio" id="urgencia_media" name="urgencia" value="media">
+                        <label for="urgencia_media">Media</label>
+
+                        <input type="radio" id="urgencia_baja" name="urgencia" value="baja">
+                        <label for="urgencia_baja">Baja</label>
+                      </div>
+
+                     <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Guardar Registro</button>
+                        <button type="reset" class="btn btn-danger">Limpiar Formulario</button>
+                    </div>
+                </fieldset>
+            </div>
+
+
+             
+
+
+            <!--Demostración de Tarjetas de Animales + Badges -->
+          <h3>Fichas de Animales Rescatados</h3>
+            <div class="grid-cards" style="margin-bottom: 1.5rem;">
+                <article class="card">
+                    <div class="card-header">
+                        <h4 class="card-title">Coddy (Perro)</h4>
+                        <span class="badge badge-alta">Urgencia Alta</span>
+                    </div>
+                    <p class="card-meta">ID: 001 | Categoría: Perros</p>
+                    <p class="card-body">Caso Av. Reales Tamarindo. Presenta herida en pata trasera izquierda y desnutrición.</p>
+                    <div class="card-footer">
+                        <span class="badge badge-danger">En Tratamiento</span>
+                        <a href="rescates.html" class="btn btn-primary">Atender Caso</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <h4 class="card-title">Michi (Gato)</h4>
+                        <span class="badge badge-media">Urgencia Media</span>
+                    </div>
+                    <p class="card-meta">ID: 002 | Categoría: Gatos</p>
+                    <p class="card-body">Caso Parque Central. Encontrado desorientado; vacunación y desparasitación al día.</p>
+                    <div class="card-footer">
+                        <span class="badge badge-warning">Estable</span>
+                        <a href="rescates.html" class="btn btn-secondary">Ver Seguimiento</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-header">
+                        <h4 class="card-title">Piquero Patas Azules</h4>
+                        <span class="badge badge-baja">Urgencia Baja</span>
+                    </div>
+                    <p class="card-meta">ID: 003 | Fauna Silvestre</p>
+                    <p class="card-body">Fauna silvestre en observación. Evaluando reubicación con autoridades ambientales.</p>
+                    <div class="card-footer">
+                        <span class="badge badge-success">En Observación</span>
+                        <a href="rescates.html" class="btn btn-primary">Ver Expediente</a>
+                    </div>
+                </article>
+            </div>
+       </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Sistema de Rescate y Adopción Animal. Todos los derechos reservados.</p>
+            <p>&copy; Autor: Jonathan Yugcha</p>
+            <p>Contacto: jonathanresc@refugioanimal.org | Teléfono: +593 99 927 6898</p>
+        </div>
+    </footer>
+</body>
+</html>

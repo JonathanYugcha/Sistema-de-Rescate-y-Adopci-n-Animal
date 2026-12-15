@@ -1,0 +1,476 @@
+/* ==========================================================================
+   CONFIGURACIÓN DEL DESIGN SYSTEM (:root y Reset)
+   ========================================================================== */
+:root {
+    /* Paleta de colores corporativa */
+    --color-primary: #2d6a4f;         /* Verde bosque - Acción principal y marca */
+    --color-primary-hover: #1b4332;   /* Verde oscuro para interacción */
+    --color-secondary: #457b9d;       /* Azul acero - Acción secundaria */
+    --color-secondary-hover: #1d3557; /* Azul marino */
+    
+    /* Colores semánticos (Estados y Alertas) */
+    --color-success: #2a9d8f;
+    --color-success-bg: #d8f3dc;
+    --color-success-text: #1b4332;
+    --color-warning: #e9c46a;
+    --color-warning-bg: #fefae0;
+    --color-warning-text: #7f4f24;
+    --color-purpurafrio:#4d004d;
+
+    --color-danger: #d62828;
+    --color-danger-hover: #9b2226;
+    --color-danger-bg: #ffe5ec;
+    --color-danger-text: #800f2f;
+    --color-Amarillo-Pastel:#FFFF80;
+    --color-rojo-coral:#ff4d4d;
+    --color-arlequin: #4ce600;
+    --color-borgoña:#99001a;
+    --color-turquezabrillante: #00e6e6;
+    --color-pink500:#D63384;
+    --color-verdeislamico:#009900;
+    --color-azulbondo:#0095b3;
+     --color-amarilloelectrico:#ffff00;
+
+
+
+    /* Neutros y Superficies */
+    --color-bg: #f8f9fa;
+    --color-surface: #ffffff;
+    --color-text: #212529;
+    --color-text-muted: #6c757d;
+    --color-border: #dee2e6;
+    --color-linear-gradient:(135deg, #e61841, #498d5d);
+    --color-gradient:(135deg, #ffff00, #1e803b);
+
+    /* Tipografía y Espaciado */
+    --font-family-base: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+    --border-radius: 8px;
+    --border-radius-pill: 50px;
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --transition-base: all 0.2s ease-in-out;
+}
+
+/* Regla general box-sizing y reset básico */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/*aplicacion de la tipografia base al Body*/
+body {
+    font-family: var(--font-family-base);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   ESTRUCTURA BASE (Layout, Header, Nav, Footer)
+   ========================================================================== */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.site-header {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    padding: 1.5rem 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.site-header p{
+  color: #e9c46a;
+  box-shadow: #800f2f;
+  padding: 1rem 0;
+}
+
+.site-header h1 {
+    font-size: 1.75rem;
+    margin-bottom: 0.25rem;
+    color: #e98a8a;
+    text-shadow: 2px 0 0px #800040, 3px 2px 0px rgba(77,0,38,0.5), 3px 0 3px #FF002B, 5px 0 3px #800015, 6px 2px 3px rgba(77,0,13,0.5), 6px 0 9px #FF5500, 8px 0 9px #802A00, 9px 2px 9px rgba(77,25,0,0.5), 9px 0 18px #FFD500, 11px 0 18px #806A00, 12px 2px 18px rgba(77,66,0,0.5), 12px 0 30px #D4FF00, 14px 0 30px #6A8000, 15px 2px 30px rgba(64,77,0,0.5), 15px 0 45px #80FF00, 17px 0 45px #408000, 17px 2px 45px rgba(38,77,0,0.5);
+}
+
+.site-nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.site-nav a {
+    color: var(--color-surface);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--border-radius);
+    transition: var(--transition-base);
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: var(--color-primary-hover);
+    outline: 2px solid var(--color-surface);
+}
+
+main {
+    flex: 1;
+    padding: 2rem 0;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h2 {
+    color: var(--color-danger-text);
+    margin-bottom: 0.75rem;
+    border-bottom: 2px solid var(--color-border);
+    padding-bottom: 0.4rem;
+}
+h3{
+     margin-top: 2.5rem;
+}
+
+.hero-banner {
+    width: 100%;
+    background-position:center;
+    max-height: 580px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    margin-top: 1rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.site-footer {
+    background-color: #1b4332;
+    color: #e9ecef;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+/* ==========================================================================
+   COMPONENTE: BOTONES (.btn)
+   ========================================================================== */
+.btn {
+    display: inline-block;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.65rem 1.25rem;
+    border: 2px solid transparent;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: var(--transition-base);  
+}   
+
+/* Accesibilidad al navegar con teclado */
+.btn:focus {
+    outline: 3px solid rgba(45, 106, 79, 0.4);
+    outline-offset: 2px;
+}
+
+/* Botón Primario registrar rescate*/
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+/* Botón Secundario ver detalles*/
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-surface);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-secondary-hover);
+}
+
+.btn-secondary:focus {
+    outline-color: rgba(69, 123, 157, 0.4);
+}
+
+/* Botón de Peligro */
+.btn-danger {
+    background-color: var(--color-danger);
+    color: var(--color-surface);
+}
+
+.btn-danger:hover {
+    background-color: var(--color-danger-hover);
+}
+
+.btn-danger:focus {
+    outline-color: rgba(214, 40, 40, 0.4);
+}
+
+/* ==========================================================================
+   COMPONENTE: FORMULARIOS (.form-group, .form-control)
+   ========================================================================== */
+.form-card {
+    background-color: var(--color-rojo-coral);
+    background: linear-gradient(to right, #ff8080, #498d5d, yellow);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--color-border);
+    color: rgb(33, 233, 210);
+}
+
+.form-fieldset {
+    border: 1px solid var(--color-danger);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.form-fieldset legend {
+    font-weight: 700;
+    color: var(--color-Amarillo-Pastel);
+    padding: 0 0.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: var(--color-text);
+}
+
+/* Estilos para input, select y textarea */
+.form-control {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    font-family: inherit;
+    font-size: 100%;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--border-radius);
+    transition: var(--transition-base);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--color-pink500);
+    box-shadow: 0 0 0 3px var(--color-pink500);
+}
+
+.radio-group {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    padding-top: 0.25rem;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10%;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+/* ==========================================================================
+   COMPONENTE: TARJETAS (.card y .grid-cards)
+   ========================================================================== */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.card {
+    background-color: var(--color-Amarillo-Pastel);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-md);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: var(--transition-base);
+    box-shadow: 15px 15px 18px #20b90b;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    color: var(--color-primary-hover);
+    margin: 0;
+}
+
+
+.card-meta {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    margin-bottom: 0.75rem;
+}
+
+.card-body {
+    color: var(--color-text);
+    margin-bottom: 1.25rem;
+    flex-grow: 1;
+}
+
+.card-footer {
+    border-top: 1px solid var(--color-border);
+    padding-top: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+
+/* ==========================================================================
+   COMPONENTE: ALERTAS / BADGES (.badge)
+   ========================================================================== */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: var(--border-radius-pill);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
+/* Urgencia Alta / Peligro */
+.badge-alta{
+    background-color: var(--color-danger-bg);
+    color: var(--color-danger);
+    border: 1px solid var(--color-danger);
+}
+
+.badge-danger {
+    background-color: var(--color-danger-bg);
+    color: var(--color-danger);
+    border: 1px solid var(--color-danger);
+}
+
+/* Urgencia Media / Advertencia */
+.badge-media{
+    background-color: var(--color-warning-bg);
+    color: var(--color-warning-text);
+    border: 1px solid var(--color-warning);
+}
+
+.badge-warning {
+    background-color: var(--color-azulbondo);
+    color: var(--color-warning-text);
+    border: 1px solid var(--color-warning);
+}
+
+/* Urgencia Baja / Éxito */
+.badge-baja{
+    background-color: var(--color-Amarillo-Pastel);
+    color: var(--color-arlequin);
+    border: 1px solid var(--color-success);
+}
+
+.badge-success {
+    background-color: var(--color-arlequin);
+    color: var(--color-borgoña);
+    border: 1px solid var(--color-borgoña);
+}
+
+/* Estado Neutro / Informativo */
+.badge-info {
+    background-color: #ab8fb6;
+    color: var(--color-secondary-hover);
+    border: 1px solid var(--color-warning);
+}
+
+/* ==========================================================================
+  TABLAS RESPONSIVAS (Para rescates.html)
+   ========================================================================== */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    background-color: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-md);
+    border: 2px solid var(--color-success);
+    box-shadow: 15px 15px 18px #20b90b;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    box-shadow: 15px 15px 18px #20b90b;
+}
+
+.data-table caption {
+    padding: 1rem;
+    font-weight: 700;
+    color: var(--color-primary-hover);
+    background-color: #f1f3f5;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.table-active {
+  padding: 1p;
+  border: 1px solid var(--color-danger);
+  
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.data-table th {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+    font-weight: 600;
+}
+
+.data-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
