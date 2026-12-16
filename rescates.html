@@ -4,26 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Listado de Rescates del Sistema de Control de Rescate y Adopcion Animal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+    <header class="site-header">
+        <div class="container"> 
         <h1>Refugio de Rescate y Adopción Animal</h1>
-        <nav>
+        <nav class="site-nav" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="reportar.html">Reportar Rescate</a></li>
                 <li><a href="rescates.html">Listado de Rescates</a></li>
             </ul>
         </nav>
+        </div>
     </header>
 
-    <main>
+    <main class="container">
         <section>
-            <h2>Listado de Casos Registrados</h2>
-            <p>A continuación se muestra el registro detallado de los animales ingresados al refugio.</p>
+            <article class="card">
+             <div class="card-header">
+               <h2 class="card-title">Listado de Casos Registrados</h2>
+               <span class="badge badge-info">Total: 4 casos</span>
+            </div>
+               <p class="card-meta">A continuación se muestra el registro detallado de los animales ingresados al refugio.</p>
 
-            <table border="1">
+
+            <div class="card-body">
+               <div class="table-responsive"> 
+            <table class="data-table">
                 <caption>Registro General de Animales Rescatados</caption>
                 <thead>
                     <tr>
@@ -36,54 +47,58 @@
                         <th scope="col">Descripción / Observaciones</th>
                     </tr>
                 </thead>
-                <tbody>
+                <tbody class="table-active">
                     <tr>
                         <td>001</td>
-                        <td>Coddy</td>
+                        <td><strong>Coddy</strong></td>
                         <td>Perros</td>
                         <td>(Caso Av. Reales tamarindo)</td>
-                        <td>Alta</td>
-                        <td>En Tratamiento</td>
+                        <td><span class="badge badge-alta">Alta</span></td>
+                        <td><span class="badge badge-warning">En Tratamiento</span></td>
                         <td>Presentaba desnutrición severa y herida en la pata trasera izquierda.</td>
                     </tr>
                     <tr>
                         <td>002</td>
-                        <td>Michi</td>
+                        <td><strong> Michi</strong></td>
                         <td>Gatos</td>
                         <td> (Caso Parque central)</td>
-                        <td>Media</td>
-                        <td>Estable</td>
+                        <td><span class="badge badge-media">Media</span></td>
+                        <td><span class="badge badge-info">Estable</span></td>
                         <td>Encontrado desorientado. Vacunación y desparasitación al día.</td>
                     </tr>
                     <tr>
                         <td>003</td>
-                        <td>piquero patas azules</td>
+                        <td><strong>piquero patas azules</strong></td>
                         <td>Fauna Silvestre</td>
-                        <td>  </td>
-                        <td>Baja</td>
-                        <td>En Observación</td>
+                        <td>particular</td>
+                        <td><span class="badge badge-baja">Baja</span></td>
+                        <td><span class="badge badge-info">En Observación</span></td>
                         <td>Rescatado de tenencia ilegal. Evaluando reubicación con autoridades ambientales.</td>
                     </tr>
                     <tr>
                         <td>004</td>
-                        <td>Luna</td>
+                        <td><strong>Luna</strong></td>
                         <td>Perros</td>
                         <td>(Caso Av. principal)</td>
-                        <td>Media</td>
-                        <td>Listo para Adopción</td>
+                        <td><span class="badge badge-media">Media</span></td>
+                        <td><span class="badge badge-success">Listo para Adopción</span></td>
                         <td>Recuperada completamente, sociables con otros animales y niños.</td>
                     </tr>
                 </tbody>
-            </table>
+             </table>
+            </div>
+          </div>
+          </article>
         </section>
     </main>
-    <br>
-    <footer>
-        <br>
+
+   <footer class="site-footer">
+        <div class="container">
         <p> &copy; 2026 Sistema de Rescate y Adopción Animal.  Todos los derechos reservados.</p>
         <p> &copy; Autor: Jonathan Yugtcha</p>
         <p>Contacto: jonathanresc@refugioanimal.org | Teléfono: +593 99 927 6898</p>
+        </div>
     </footer>
-
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

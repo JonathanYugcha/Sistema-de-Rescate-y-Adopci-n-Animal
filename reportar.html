@@ -4,77 +4,92 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reportar Rescates para el Sistema de Control Animal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
+    <header class="site-header">
+    <div class="container"> 
         <h1>Refugio de Rescate y Adopción Animal</h1>
-        <nav>
-            <ul>
+          <nav class="site-nav" aria-label="Navegación principal">
+             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="reportar.html">Reportar Rescate</a></li>
                 <li><a href="rescates.html">Listado de Rescates</a></li>
-            </ul>
-        </nav>
-        <img src="imagen/rescate.png" alt=" " width="400"> 
+             </ul>
+          </nav>
+        </div>
+         
     </header>
 
-    <main>
+    <main class="container">
         <section>
+            <img src="imagen/rescate.png" alt="Animales rescatados en el refugio esperando adopción" class="hero-banner">
             <h2>Formulario de Ingreso de un Nuevo Animal Rescatado</h2>
             <p>Por favor, complete todos los datos requeridos para registrar el caso en el sistema.</p>
+        </section>
 
-            <form action="#" method="post">
-                <fieldset>
-                    <legend>Información del Caso</legend>
+        <section>
+            <form action="#" method="post" class="form-card">
+                <fieldset class="form-fieldset">
+                    <legend>Información del Caso que se va a Reportar</legend>
 
-                    <p>
-                        <label for="titulo">Nombre o Título del caso:</label><br>
-                        <input type="text" id="titulo" name="titulo" required placeholder="Ej. Perro rescatado en la Av. Central">
-                    </p>
+                   <div class="form-group">
+                        <label for="titulo" class="form-label">Nombre o Título del caso:</label>
+                        <input type="text" id="titulo" name="titulo" class="form-control" required placeholder="Ej. Perro rescatado en la Av. Central">
+                    </div>
 
-                    <p>
-                        <label for="categoria">Categoría del animal:</label><br>
-                        <select id="categoria" name="categoria" required>
+                    <div class="form-group">
+                        <label for="categoria" class="form-label">Categoría del animal:</label><br>
+                        <select id="categoria" name="categoria" class="form-control" required>
                             <option value="">-- Seleccione una opción --</option>
                             <option value="perros">Perros</option>
                             <option value="gatos">Gatos</option>
                             <option value="fauna_silvestre">Fauna Silvestre</option>
                         </select>
-                    </p>
+                    </div>
 
-                    <fieldset>
-                        <legend>Nivel de Urgencia Médica:</legend>
-                        <input type="radio" id="urgencia_alta" name="urgencia" value="alta" required>
-                        <label for="urgencia_alta">Alta</label><br>
+                    <fieldset class="form-fieldset">
+                        <legend>Nivel de Urgencia Médica Requerida:</legend>
+                        <div class="radio-group">
+                         <label for="urgencia_alta" class="radio-item">
+                          <input type="radio" id="urgencia_alta" name="urgencia" value="alta" required>
+                           Alta</label>
 
-                        <input type="radio" id="urgencia_media" name="urgencia" value="media">
-                        <label for="urgencia_media">Media</label><br>
+                        
+                        <label for="urgencia_media" class="radio-item">
+                         <input type="radio" id="urgencia_media" name="urgencia" value="media">
+                          Media</label>
 
-                        <input type="radio" id="urgencia_baja" name="urgencia" value="baja">
-                        <label for="urgencia_baja">Baja</label>
+                        <label for="urgencia_baja" class="radio-item">
+                          <input type="radio" id="urgencia_baja" name="urgencia" value="baja">
+                        Baja</label>
+                      
+                      </div>
                     </fieldset>
 
-                    <p>
-                        <label for="descripcion">Descripción detallada del estado de hallazgo:</label><br>
-                        <textarea id="descripcion" name="descripcion" rows="6" cols="50" required placeholder="Describa aquí el estado físico, lugar exacto y condiciones en las que se encontró el animal..."></textarea>
-                    </p>
+                    <div class="form-group">
+                        <label for="descripcion" class="form-label">Descripción detallada del estado de hallazgo:</label>
+                        <textarea id="descripcion" name="descripcion" rows="6" cols="50" class="form-control" required placeholder="Describa aquí el estado físico, lugar exacto y condiciones en las que se encontró el animal..."></textarea>
+                    </div>
 
-                    <p>
-                        <button type="submit">Guardar Registro</button>
-                        <button type="reset">Limpiar Formulario</button>
-                    </p>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Guardar Registro</button>
+                        <button type="reset" class="btn btn-danger">Limpiar Formulario</button>
+                    </div>
                 </fieldset>
             </form>
         </section>
     </main>
     
-    <footer>
-        <br><br>
+    <footer class="site-footer">
+      <div class="container">
         <p>&copy; 2026 Sistema de Rescate y Adopción Animal. Todos los derechos reservados.</p>
         <p> &copy; Autor: Jonathan Yugcha</p>
         <p>Contacto: jonathanresc@refugioanimal.org | Teléfono: +593 99 927 6898</p>
+      </div> 
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
